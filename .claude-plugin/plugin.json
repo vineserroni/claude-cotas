@@ -1,0 +1,6 @@
+{
+  "name": "cotas",
+  "version": "1.0.0",
+  "description": "Cotas do Codex, do Claude Code e do Gemini (agy): anéis com o que resta das janelas de 5 horas e da semana, numa faixa acima da caixa de mensagem",
+  "types": "./types/index.d.ts"
+}

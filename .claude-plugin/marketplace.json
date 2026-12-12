@@ -1,0 +1,6 @@
+{
+  "name": "cotas",
+  "owner": { "name": "vineserroni" },
+  "description": "Cotas do Codex, do Claude Code e do Gemini numa faixa acima da caixa de mensagem do Claude.",
+  "plugins": [{ "name": "cotas", "source": "./" }]
+}
